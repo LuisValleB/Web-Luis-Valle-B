@@ -78,7 +78,8 @@ export const athleteData = {
         { title: "Neuquén Informa — Villa La Angostura cerró con éxito una nueva edición del K42", link: "https://www.neuqueninforma.gob.ar/amp/noticias/2026/11/10/267047-villa-la-angostura-cerro-con-exito-una-nueva-edicion-del-k42" },
         { title: "Realidad Sanmartinense — Gran actuación en el ASICS K42 de Villa La Angostura", link: "https://realidadsm.com/2026/11/08/gran-actuacion-de-los-atletas-locales-en-el-asics-k42-de-villa-la-angostura/" },
         { title: "Diario Andino — Villa La Angostura ya vive el K42", link: "https://www.diarioandino.com.ar/noticias/2026/11/06/239028-villa-la-angostura-ya-vive-el-k42-comenzo-la-fiesta-del-trail-running-con-corredores-de-todo-el-mundo" },
-        { title: "Cobertura Runchile — 1ª Fecha Desafío Trail Running Parquemet 2026", link: "https://runchile.cl/cerca-de-1-100-corredores-dieron-vida-a-la-primera-fecha-del-desafio-trail-running-parquemet-2026/" }
+        { title: "Cobertura Runchile — 1ª Fecha Desafío Trail Running Parquemet 2026", link: "https://runchile.cl/cerca-de-1-100-corredores-dieron-vida-a-la-primera-fecha-del-desafio-trail-running-parquemet-2026/" },
+        { title: "Sportlife España — K42 Canarias Anaga Maratón 2026 (4° Luis Valle Barrientos)", link: "https://www.sportlife.es/trailrun/cronicas/roberto-lorenzi-gemma-arenas-se-imponen-en-k42-canarias-anaga-maraton_337423_102.html" }
     ],
     selections: [
         { year: 2017, event: "Sudamericano de Trail", location: "Argentina", flag: "/banderas/bandera argentina.webp", result: "5° General, 1° por equipos (42K)" },
@@ -331,7 +332,8 @@ export const athleteData = {
         { year: 2026, race: "Dynafit Transalpine Run (7 Etapas) <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">28 de agosto al 3 de septiembre</span>", distance: "258km", position: "1° General", country: "Suiza", highlight: true },
         { year: 2026, race: "Cascada Trail by Jetour <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">3 de octubre</span>", distance: "30K", position: "1° General", country: "Chile", highlight: true },
         { year: 2026, race: "CMPC Frontera Trail — Campeonato Nacional Classic <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">25 de octubre</span>", distance: "15K", position: "1° General (Campeón Nacional • 01:12:08)", country: "Chile", highlight: true },
-        { year: 2026, race: "ASICS K42 Series Villa La Angostura <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">7 de noviembre</span>", distance: "42K", position: "1° General (03:18:47)", country: "Argentina", highlight: true }
+        { year: 2026, race: "ASICS K42 Series Villa La Angostura <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">7 de noviembre</span>", distance: "42K", position: "1° General (03:18:47)", country: "Argentina", highlight: true },
+        { year: 2026, race: "K42 Canarias Anaga Marathon <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">6 de diciembre</span>", distance: "44K (+2415m)", position: "4° General (03:54:24)", country: "España", highlight: true }
     ],
     torrencialGallery: [
         "PSX_20260630_185747.jpg", "PSX_20260630_185853.jpg", "PSX_20260630_190041.jpg", "PSX_20260630_190301.jpg",
@@ -456,5 +458,20 @@ export const athleteData = {
         "PSX_20260517_132918.jpg",
         "PSX_20260517_132945.jpg",
         "PSX_20260517_133022.jpg"
+    ],
+    k42CanariasGallery: [
+        "k42_anaga_marathon_k21_k42_punto_9_843_canaryactionpix_fotografia_deportiva_deportes_tenerife_canarias-583766-O.jpg",
+        "PSX_20261206_201742.jpg",
+        "k42_anaga_marathon_2026_k21_k42_punto1_img_1467_canaryactionpix_fotografia_fotografo_deportivo_deportes_tenerife_canarias-575582-O.jpg",
+        "k42_anaga_marathon_k21_k42_punto_6_10_canaryactionpix_fotografia_deportiva_deportes_tenerife_canarias-572270-O.jpg",
+        "k42_anaga_marathon_k42_punto_5_bajada_bejia_canaryactionpix-4-574699-O.jpg",
+        "igexport-DgnbKXDFR5s.heic.jpg",
+        "k42_anaga_marathon_k42_punto_5_bajada_bejia_canaryactionpix-3-574699-O.jpg",
+        "k42_anaga_marathon_2026_k21_k42_punto8_img_5047_canaryactionpix_fotografia_fotografo_deportivo_deportes_tenerife_canarias-575581-O.jpg",
+        "k42_anaga_marathon_k21_k42_punto_3_08_canaryactionpix_fotografia_deportiva_deportes_tenerife_canarias-572836-O.jpg",
+        "k42_anaga_marathon_k21_k42_punto_7_1376_canaryactionpix_fotografia_deportiva_deportes_tenerife_canarias-577048-O.jpg",
+        "igexport-DgnYx7hiEWY-20.jpg",
+        "1000368589.jpeg",
+        "PSX_20261205_205439.jpg"
     ]
 };

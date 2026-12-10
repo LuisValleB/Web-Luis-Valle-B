@@ -44,6 +44,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initFronteraGallery();
     initK42_2026Gallery();
     initParquemetGallery();
+    initK42CanariasGallery();
 });
 
 let currentImageIndex = 0;
@@ -168,6 +169,22 @@ function initParquemetGallery() {
     });
     
     if (athleteData.parquemetGallery.length > 6) addLoadMoreButton(container);
+}
+
+function initK42CanariasGallery() {
+    const container = document.getElementById('k42-canarias-gallery-container');
+    if (!container || !athleteData.k42CanariasGallery) return;
+
+    athleteData.k42CanariasGallery.forEach((imgSrc, index) => {
+        const wrap = document.createElement('div');
+        wrap.className = 'tar-thumb-wrapper';
+        if (index >= 6) wrap.style.display = 'none';
+        wrap.innerHTML = `<img src="/K42 Canarias 2026/${imgSrc}" alt="K42 Canarias Anaga Marathon 2026 Foto ${index + 1}" loading="lazy">`;
+        wrap.addEventListener('click', () => openLightbox(index, athleteData.k42CanariasGallery, '/K42 Canarias 2026/'));
+        container.appendChild(wrap);
+    });
+    
+    if (athleteData.k42CanariasGallery.length > 6) addLoadMoreButton(container);
 }
 
 function addLoadMoreButton(container) {
