@@ -1404,6 +1404,108 @@ footer { background: var(--color-accent-green); color: #fff; padding: 30px 20px;
     margin-bottom: 20px;
     flex-grow: 1;
 }
+.latest-info a.btn {
+    text-align: center;
+}
+
+/* ================== STANDALONE RACE PAGES ================== */
+.race-standalone-section {
+    padding-top: 105px !important;
+    min-height: calc(100vh - 90px);
+}
+.race-page-topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-bottom: 35px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+.race-standalone-dark .race-page-topbar {
+    border-bottom-color: rgba(255, 255, 255, 0.14);
+}
+.race-back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--font-heading);
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: var(--color-accent-green);
+    padding: 8px 16px;
+    border-radius: 6px;
+    background: rgba(107, 132, 116, 0.1);
+    transition: var(--transition);
+}
+.race-back-link:hover {
+    background: var(--color-accent-green);
+    color: #fff;
+}
+.race-standalone-dark .race-back-link {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.12);
+}
+.race-standalone-dark .race-back-link:hover {
+    background: rgba(255, 255, 255, 0.24);
+}
+.race-share-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: var(--font-heading);
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: var(--color-accent-orange);
+    background: transparent;
+    border: 1.5px solid var(--color-accent-orange);
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: var(--transition);
+}
+.race-share-btn svg {
+    width: 16px;
+    height: 16px;
+    fill: currentColor;
+}
+.race-share-btn:hover {
+    background: var(--color-accent-orange);
+    color: #fff;
+}
+.race-standalone-dark .race-share-btn {
+    color: var(--color-gold);
+    border-color: var(--color-gold);
+}
+.race-standalone-dark .race-share-btn:hover {
+    background: var(--color-gold);
+    color: #1a1a1a;
+}
+.race-page-bottombar {
+    text-align: center;
+    margin-top: 50px;
+    padding-top: 30px;
+    border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+.race-standalone-dark .race-page-bottombar {
+    border-top-color: rgba(255, 255, 255, 0.14);
+}
+@media (max-width: 640px) {
+    .race-standalone-section {
+        padding-top: 90px !important;
+    }
+    .race-page-topbar {
+        margin-bottom: 24px;
+    }
+    .race-back-link,
+    .race-share-btn {
+        font-size: 0.82rem;
+        padding: 7px 12px;
+    }
+}
 .epic-section {
     display: none;
 }

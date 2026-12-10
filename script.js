@@ -22,13 +22,41 @@ window.toggleEpic = function(id) {
     }
 };
 
-// Force page to start at the top on reload
+window.shareCurrentRace = async function(btn) {
+    const url = window.location.href;
+    const title = (btn && btn.getAttribute('data-share-title')) || document.title;
+    const labelSpan = btn ? btn.querySelector('span') : null;
+
+    if (navigator.share) {
+        try {
+            await navigator.share({ title, url });
+            return;
+        } catch (err) {
+            if (err && err.name === 'AbortError') return;
+        }
+    }
+
+    try {
+        await navigator.clipboard.writeText(url);
+        if (labelSpan) {
+            const orig = labelSpan.textContent;
+            labelSpan.textContent = '¡Enlace copiado!';
+            setTimeout(() => { labelSpan.textContent = orig; }, 2200);
+        }
+    } catch {
+        window.prompt('Copia este enlace para compartir:', url);
+    }
+};
+
+// Scroll to top on fresh navigation unless a hash anchor is present
 if ('scrollRestoration' in history) {
     history.scrollRestoration = 'manual';
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-    window.scrollTo(0, 0);
+    if (!window.location.hash) {
+        window.scrollTo(0, 0);
+    }
     initHero();
     initStats();
     initUtmbCircuit();
@@ -37,6 +65,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initPressAndVideos();
     initContact();
     initScrollEffects();
+    setupLightboxEvents();
     initTarGallery();
     initTorrencialGallery();
     initK42Gallery();
@@ -208,12 +237,12 @@ function addLoadMoreButton(container) {
 
 function setupLightboxEvents() {
     if(window.lightboxEventsBound) return;
-    window.lightboxEventsBound = true;
-    
     const lightbox = document.getElementById('lightbox');
     const closeBtn = document.querySelector('.lightbox-close');
     const prevBtn = document.querySelector('.lightbox-prev');
     const nextBtn = document.querySelector('.lightbox-next');
+    if (!lightbox || !closeBtn || !prevBtn || !nextBtn) return;
+    window.lightboxEventsBound = true;
 
     closeBtn.addEventListener('click', closeLightbox);
     prevBtn.addEventListener('click', prevImage);
@@ -258,8 +287,10 @@ function nextImage() {
 }
 
 function initHero() {
-    document.getElementById('hero-phrase').textContent = athleteData.profile.phrase;
+    const phraseEl = document.getElementById('hero-phrase');
     const badgesDiv = document.getElementById('hero-badges');
+    if (!phraseEl || !badgesDiv) return;
+    phraseEl.textContent = athleteData.profile.phrase;
     athleteData.profile.recognitions.forEach(rec => {
         const span = document.createElement('span');
         span.className = 'sel-result';
@@ -274,6 +305,8 @@ function initHero() {
 }
 
 function initStats() {
+    const statsDiv = document.getElementById('hero-stats');
+    if (!statsDiv) return;
     const totalRaces = athleteData.results.length;
     let firstPlaces = 0;
     let podiums = 0;
@@ -292,7 +325,6 @@ function initStats() {
 
     const yearsActive = new Date().getFullYear() - athleteData.profile.started;
 
-    const statsDiv = document.getElementById('hero-stats');
     const stats = [
         { label: 'Años Compitiendo', value: yearsActive },
         { label: 'Carreras', value: totalRaces },
@@ -333,6 +365,7 @@ function getFlagHtml(country) {
 
 function renderTimeline(filterType = 'all', expandAll = false) {
     const container = document.getElementById('timeline-container');
+    if (!container) return;
     container.innerHTML = '';
     
     currentFilter = filterType;
@@ -499,7 +532,9 @@ function initUtmbCircuit() {
 
         const noteHtml = item.note ? `<p class="utmb-card-note">${item.note}</p>` : '';
         let actionHtml = '';
-        if (item.epicId) {
+        if (item.pageUrl) {
+            actionHtml = `<a href="${item.pageUrl}" class="utmb-card-action">Ver crónica 100K →</a>`;
+        } else if (item.epicId) {
             actionHtml = `<button type="button" class="utmb-card-action" onclick="toggleEpic('${item.epicId}')">Ver crónica 100K →</button>`;
         } else if (item.link) {
             actionHtml = `<a href="${item.link}" target="_blank" rel="noopener noreferrer" class="utmb-card-action">Prensa: Runchile →</a>`;
@@ -592,24 +627,29 @@ function initSponsors() {
 
 function initPressAndVideos() {
     const videoContainer = document.getElementById('video-grid');
-    // Just load first 3 videos to not destroy performance.
-    athleteData.videos.slice(0, 3).forEach(id => {
-        const wrap = document.createElement('div');
-        wrap.className = 'video-wrapper';
-        wrap.innerHTML = `<iframe width="560" height="315" src="https://www.youtube.com/embed/${id}" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>`;
-        videoContainer.appendChild(wrap);
-    });
+    if (videoContainer) {
+        // Just load first 3 videos to not destroy performance.
+        athleteData.videos.slice(0, 3).forEach(id => {
+            const wrap = document.createElement('div');
+            wrap.className = 'video-wrapper';
+            wrap.innerHTML = `<iframe width="560" height="315" src="https://www.youtube.com/embed/${id}" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>`;
+            videoContainer.appendChild(wrap);
+        });
+    }
 
     const pressList = document.querySelector('#press-list ul');
-    athleteData.press.forEach(p => {
-        const li = document.createElement('li');
-        li.innerHTML = `<a href="${p.link}" target="_blank" rel="noopener noreferrer">${p.title}</a>`;
-        pressList.appendChild(li);
-    });
+    if (pressList) {
+        athleteData.press.forEach(p => {
+            const li = document.createElement('li');
+            li.innerHTML = `<a href="${p.link}" target="_blank" rel="noopener noreferrer">${p.title}</a>`;
+            pressList.appendChild(li);
+        });
+    }
 }
 
 function initContact() {
     const container = document.getElementById('contact-links');
+    if (!container) return;
     const l = athleteData.links;
     container.innerHTML = `
         <a href="mailto:${l.email}">Email</a>
@@ -622,13 +662,15 @@ function initContact() {
 
 function initScrollEffects() {
     const navbar = document.getElementById('navbar');
-    window.addEventListener('scroll', () => {
-        if (window.scrollY > 50) {
-            navbar.classList.add('scrolled');
-        } else {
-            navbar.classList.remove('scrolled');
-        }
-    });
+    if (navbar && navbar.getAttribute('data-static-scrolled') !== 'true') {
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+    }
 
     const revealElements = document.querySelectorAll('.section-reveal');
     const revealOptions = { threshold: 0.1, rootMargin: "0px 0px -50px 0px" };

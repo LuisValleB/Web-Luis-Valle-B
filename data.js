@@ -105,7 +105,7 @@ export const athleteData = {
             image: "torrencial 2026.jpg",
             imagePos: "center 20%",
             galleryIndex: 0,
-            epicId: "torrencial2026"
+            pageUrl: "/torrencial-valdivia-2026/"
         },
         {
             year: 2025,
