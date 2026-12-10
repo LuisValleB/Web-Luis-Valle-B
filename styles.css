@@ -435,20 +435,85 @@ ul { list-style: none; }
     background: var(--color-accent-green);
     color: #fff;
 }
-.ig-embed-wrapper {
-    max-width: 460px;
+.ig-video-card-wrapper {
+    max-width: 640px;
     margin: 40px auto 0;
-    border-radius: 10px;
-    overflow: hidden;
-    background: #fff;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
-    border: 1px solid rgba(0,0,0,0.06);
 }
-.ig-embed-wrapper iframe {
-    width: 100%;
-    height: 620px;
-    border: 0;
+.ig-video-card {
+    position: relative;
     display: block;
+    border-radius: 12px;
+    overflow: hidden;
+    aspect-ratio: 16 / 9;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.14);
+    text-decoration: none;
+    background: #1a1a1a;
+}
+.ig-video-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 35%;
+    display: block;
+    transition: transform 0.4s ease, filter 0.4s ease;
+    filter: brightness(0.82);
+}
+.ig-video-card:hover img {
+    transform: scale(1.04);
+    filter: brightness(0.9);
+}
+.ig-video-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.72) 0%, rgba(0, 0, 0, 0.15) 55%, rgba(0, 0, 0, 0.08) 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    padding: 20px;
+}
+.ig-video-play-btn {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    border: 2px solid rgba(255, 255, 255, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.25s ease, background 0.25s ease;
+}
+.ig-video-card:hover .ig-video-play-btn {
+    transform: scale(1.1);
+    background: var(--color-accent-orange);
+    border-color: #fff;
+}
+.ig-video-play-btn svg {
+    width: 30px;
+    height: 30px;
+    fill: #fff;
+    margin-left: 4px;
+}
+.ig-video-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(0, 0, 0, 0.65);
+    color: #fff;
+    padding: 8px 18px;
+    border-radius: 24px;
+    font-family: var(--font-heading);
+    font-size: 0.95rem;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+}
+.ig-video-label svg {
+    width: 16px;
+    height: 16px;
+    fill: #fff;
 }
 
 .tar-full-gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; margin-top: 20px; }
