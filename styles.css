@@ -362,7 +362,7 @@ ul { list-style: none; }
 .tar-btn:hover { background: transparent; color: #fff; border-color: #fff; }
 
 /* ================== TORRENCIAL EPIC HIGHLIGHT ================== */
-.torrencial-epic { background: #232d3b; color: rgba(255,255,255,0.9); padding: 100px 20px; position: relative; }
+.torrencial-epic { background: #232d3b; color: rgba(255,255,255,0.9); padding: 100px 20px; position: relative; overflow-x: hidden; }
 .torrencial-epic-header { text-align: center; margin-bottom: 50px; }
 .brand-logo-torrencial { max-width: 250px; margin-bottom: 25px; border-radius: 8px; }
 .tor-badge { display: inline-block; background: #3a506b; color: #fff; padding: 6px 20px; border-radius: 30px; font-weight: bold; font-size: 0.95rem; margin-bottom: 25px; text-transform: uppercase; letter-spacing: 1px; }
@@ -498,33 +498,117 @@ ul { list-style: none; }
 .k42-closing-quote strong {
     color: var(--color-text-main) !important;
 }
-@media (max-width: 640px) {
-    .k42-canarias-epic .torrencial-text,
-    .k42-canarias-epic .torrencial-sidebar {
-        min-width: 0;
+@media (max-width: 768px) {
+    .torrencial-epic {
+        padding: 70px 16px;
+    }
+    .torrencial-epic-header {
+        margin-bottom: 32px;
+    }
+    .torrencial-epic-header h2 {
+        font-size: 1.95rem;
+        line-height: 1.18;
+    }
+    .torrencial-epic-header h3 {
+        font-size: 1.35rem;
+        line-height: 1.3;
+    }
+    .tor-badge {
+        font-size: 0.78rem;
+        padding: 5px 14px;
+        margin-bottom: 18px;
+    }
+    .tar-epic-subtitle {
+        font-size: 0.98rem;
+    }
+    .torrencial-content {
+        flex-direction: column;
+        gap: 28px;
+        margin-bottom: 36px;
+    }
+    .torrencial-text,
+    .torrencial-sidebar {
+        flex: 1 1 100%;
         width: 100%;
+        min-width: 0;
+    }
+    .torrencial-text {
+        font-size: 1.05rem;
+        line-height: 1.72;
+    }
+    .torrencial-stats-box,
+    .torrencial-podium {
+        padding: 20px 18px;
+        margin-bottom: 20px;
+    }
+    .torrencial-stats-box h4,
+    .torrencial-podium h4 {
+        font-size: 1.25rem;
+        margin-bottom: 14px;
+    }
+    .torrencial-stats-box li {
+        font-size: 0.98rem;
+        line-height: 1.5;
+    }
+    .podium-table td {
+        font-size: 0.96rem;
+        padding: 9px 4px;
+    }
+    .podium-table tr:first-child td,
+    .k42-canarias-epic .podium-table tr.podium-highlight-row td {
+        font-size: 1.02rem;
     }
     .k42-story-heading {
-        font-size: 1.65rem;
+        font-size: 1.55rem;
+        margin-bottom: 16px;
     }
     .k42-special-thanks {
-        padding: 20px 18px;
+        padding: 22px 18px;
+        margin: 24px 0;
+    }
+    .k42-special-thanks h3 {
+        font-size: 1.28rem;
+        text-align: center;
+        overflow-wrap: break-word;
     }
     .k42-special-thanks-body {
         flex-direction: column;
         align-items: center;
         gap: 16px;
     }
-    .k42-mayor-photo {
-        width: 150px;
-        height: 180px;
+    .k42-special-thanks-body p {
+        font-size: 1rem;
+        line-height: 1.68;
     }
-    .k42-special-thanks h3 {
-        text-align: center;
+    .k42-mayor-photo {
+        width: 145px;
+        height: 175px;
     }
     .k42-closing-quote {
-        font-size: 1.25rem;
-        padding: 14px 14px;
+        font-size: 1.2rem;
+        padding: 16px 14px;
+        margin-top: 22px;
+    }
+    .torrencial-epic .tar-actions {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+    .torrencial-epic .tor-btn {
+        margin: 0;
+        width: 100%;
+        padding: 12px 16px;
+        font-size: 0.92rem;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+}
+@media (max-width: 480px) {
+    .tar-full-gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
     }
 }
 .ig-video-card-wrapper {
@@ -1147,12 +1231,12 @@ footer { background: var(--color-accent-green); color: #fff; padding: 30px 20px;
     .quick-stats-section .hero-stats { gap: 30px; flex-direction: column; }
     .quick-stats-section .stat-number { font-size: 2.5rem; }
 
-    .tar-epic-header h2 { font-size: 2.2rem; }
-    .torrencial-epic-header h2 { font-size: 2.2rem; }
+    .tar-epic-header h2 { font-size: 2.1rem; }
+    .torrencial-epic-header h2 { font-size: 1.95rem; }
     .tar-quote { font-size: 1.5rem; }
     .tar-stats-grid { grid-template-columns: 1fr; }
     .tar-stat-val { font-size: 2.5rem; }
-    .tar-full-gallery { gap: 5px; margin-top: 10px; }
+    .tar-full-gallery { gap: 8px; margin-top: 16px; }
     .timeline-container::before { left: 20px; }
     .timeline-item { justify-content: flex-start; padding-right: 0; padding-left: 50px; width: 100%; }
     .timeline-item:nth-child(even) { padding-left: 50px; }
