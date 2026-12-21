@@ -344,12 +344,7 @@ function initHero() {
     phraseEl.textContent = athleteData.profile.phrase;
     athleteData.profile.recognitions.forEach(rec => {
         const span = document.createElement('span');
-        span.className = 'sel-result';
-        span.style.display = 'inline-block';
-        span.style.margin = '0 10px 10px 0';
-        span.style.padding = '5px 15px';
-        span.style.background = 'rgba(255,255,255,0.1)';
-        span.style.borderRadius = '20px';
+        span.className = 'hero-badge-pill';
         span.textContent = rec;
         badgesDiv.appendChild(span);
     });
