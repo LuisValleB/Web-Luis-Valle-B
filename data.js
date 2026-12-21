@@ -335,6 +335,7 @@ export const athleteData = {
         { year: 2026, race: "100K Torrencial Chile by UTMB (PILOLCURA) <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">26 de junio</span>", distance: "106km", position: "1° General (11:35:02)", country: "Chile", highlight: true, utmb: true },
         { year: 2026, race: "Dynafit Transalpine Run (7 Etapas) <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">28 de agosto al 3 de septiembre</span>", distance: "258km", position: "1° General", country: "Suiza", highlight: true },
         { year: 2026, race: "Cascada Trail by Jetour <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">3 de octubre</span>", distance: "30K", position: "1° General", country: "Chile", highlight: true },
+        { year: 2026, race: "Corrida Muévete por Nosotras <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">18 de octubre</span>", distance: "10K", position: "1° General (31:42)", country: "Chile", highlight: true },
         { year: 2026, race: "CMPC Frontera Trail — Campeonato Nacional Classic <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">25 de octubre</span>", distance: "15K", position: "1° General (Campeón Nacional • 01:12:08)", country: "Chile", highlight: true },
         { year: 2026, race: "ASICS K42 Series Villa La Angostura <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">7 de noviembre</span>", distance: "42K", position: "1° General (03:18:47)", country: "Argentina", highlight: true },
         { year: 2026, race: "Piedra del León Trail Running <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">21 de noviembre</span>", distance: "25K", position: "1° General (01:46:12)", country: "Chile", highlight: true },
@@ -545,5 +546,8 @@ export const athleteData = {
         "PSX_20260117_215441.jpg",
         "PSX_20260121_172726.jpg",
         "Screenshot_20260117_194301_Instagram.png"
+    ],
+    muevetePorNosotras2026Gallery: [
+        "igexport-DeqBu-jRzuk.heic.jpg"
     ]
 };

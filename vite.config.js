@@ -13,6 +13,7 @@ export default defineConfig({
 				"piedra-del-leon-2026": resolve(root, "piedra-del-leon-2026/index.html"),
 				"k42-2026": resolve(root, "k42-2026/index.html"),
 				"frontera-trail-2026": resolve(root, "frontera-trail-2026/index.html"),
+				"muevete-por-nosotras-2026": resolve(root, "muevete-por-nosotras-2026/index.html"),
 				"cascada-trail-2026": resolve(root, "cascada-trail-2026/index.html"),
 				"transalpine-run-2026": resolve(root, "transalpine-run-2026/index.html"),
 				"torrencial-valdivia-2026": resolve(root, "torrencial-valdivia-2026/index.html"),

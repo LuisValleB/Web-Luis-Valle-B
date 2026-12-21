@@ -81,6 +81,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initSollipulli2026Gallery();
     initPuesco2026Gallery();
     initKutralkura2026Gallery();
+    initMuevetePorNosotras2026Gallery();
 });
 
 let currentImageIndex = 0;
@@ -265,6 +266,10 @@ function initPuesco2026Gallery() {
 
 function initKutralkura2026Gallery() {
     initGenericGallery('kutralkura-2026-gallery-container', athleteData.kutralkura2026Gallery, '/Kutralkura 2026/', 'Kutralkura Trail 2026');
+}
+
+function initMuevetePorNosotras2026Gallery() {
+    initGenericGallery('muevete-por-nosotras-2026-gallery-container', athleteData.muevetePorNosotras2026Gallery, '/10K Muévete por Nosotras/', 'Corrida Muévete por Nosotras 10K 2026');
 }
 
 function addLoadMoreButton(container) {
