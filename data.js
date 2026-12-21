@@ -82,7 +82,8 @@ export const athleteData = {
         { title: "Sportlife España — K42 Canarias Anaga Maratón 2026 (4° Luis Valle Barrientos)", link: "https://www.sportlife.es/trailrun/cronicas/roberto-lorenzi-gemma-arenas-se-imponen-en-k42-canarias-anaga-maraton_337423_102.html" },
         { title: "Cobertura Runchile — Maratón de Temuco 2026 (3° General 42K)", link: "https://runchile.cl/mas-de-3-500-corredores-fueron-parte-del-maraton-de-temuco-2026/" },
         { title: "Cobertura Runchile — Sudamericano de Trail y Montaña Samaipata 2026", link: "https://runchile.cl/dos-campeones-sudamericanos-y-tres-podios-en-el-sudamericano-de-trail-y-montana-2026/" },
-        { title: "Cobertura Runchile — Sollipulli Challenge 2026 (1° General 30K)", link: "https://runchile.cl/sollipulli-challenge-2026-recibio-a-mas-de-130-corredores/" }
+        { title: "Cobertura Runchile — Sollipulli Challenge 2026 (1° General 30K)", link: "https://runchile.cl/sollipulli-challenge-2026-recibio-a-mas-de-130-corredores/" },
+        { title: "Cobertura Runchile — Puesco Trail 2026 (2° General 30K Selectiva)", link: "https://runchile.cl/mas-de-620-corredores-fueron-parte-del-puesco-trail-2026/" }
     ],
     selections: [
         { year: 2017, event: "Sudamericano de Trail", location: "Argentina", flag: "/banderas/bandera argentina.webp", result: "5° General, 1° por equipos (42K)" },
@@ -325,9 +326,9 @@ export const athleteData = {
         { year: 2025, race: "Bariloche by UTMB", distance: "22K", position: "2° General", country: "Argentina", highlight: true, utmb: true },
         { year: 2025, race: "El Cruce Saucony", distance: "100K", position: "6° General", country: "Argentina", highlight: false },
 
-        { year: 2026, race: "Kutralkura Trail (Selectiva) <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">17 de enero</span>", distance: "35K", position: "2° General", country: "Chile", highlight: true },
+        { year: 2026, race: "Kutralkura Trail (Selectiva) <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">17 de enero</span>", distance: "35K", position: "2° General (03:05:19)", country: "Chile", highlight: true },
         { year: 2026, race: "Sollipulli Challenge <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">7 de febrero</span>", distance: "30K", position: "1° General (03:59:18)", country: "Chile", highlight: true },
-        { year: 2026, race: "Puesco Trail (Selectiva) <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">28 de febrero</span>", distance: "30K", position: "2° General", country: "Chile", highlight: true },
+        { year: 2026, race: "Puesco Trail (Selectiva) <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">28 de febrero</span>", distance: "30K (+1641m)", position: "2° General (02:36:28)", country: "Chile", highlight: true },
         { year: 2026, race: "Maratón de Temuco <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">15 de marzo</span>", distance: "42K", position: "3° General (02:29:30)", country: "Chile", highlight: true },
         { year: 2026, race: "Sudamericano Samaipata <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">18 de abril</span>", distance: "43K (+1600m)", position: "7° General (03:47:17)", country: "Bolivia", highlight: true },
         { year: 2026, race: "Desafío Trail Running ParqueMet <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">17 de mayo</span>", distance: "21K (+1270m)", position: "1° General (02:00:35)", country: "Chile", highlight: true },
@@ -523,5 +524,26 @@ export const athleteData = {
         "igexport-DUwf6W2kciC-2.heic.jpg",
         "igexport-DUwf6W2kciC-3.heic.jpg",
         "igexport-DUwf6W2kciC-4.heic.jpg"
+    ],
+    puesco2026Gallery: [
+        "7C8A6407.jpg",
+        "IMG-20260228-WA0193.jpg",
+        "aalacima-cl-01049-294608-O.jpg",
+        "PSX_20260306_204853.jpg",
+        "aalacima-cl-01053-294608-O.jpg",
+        "aeric-zt-0368-3-294612-O.jpg",
+        "aleomb-ph-5392-294610-O.jpg",
+        "arenaurena-ph-6911-294611-O.jpg",
+        "arenaurena-ph-6913-294611-O.jpg",
+        "arenaurena-ph-6915-294611-O.jpg",
+        "arenaurena-ph-6916-294611-O.jpg",
+        "arenaurena-ph-6917-294611-O.jpg",
+        "asantiagoriverafotos-04586-294608-O.jpg"
+    ],
+    kutralkura2026Gallery: [
+        "7C8A4389.jpg",
+        "PSX_20260117_215441.jpg",
+        "PSX_20260121_172726.jpg",
+        "Screenshot_20260117_194301_Instagram.png"
     ]
 };

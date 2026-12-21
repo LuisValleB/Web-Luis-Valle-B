@@ -79,6 +79,8 @@ document.addEventListener('DOMContentLoaded', () => {
     initSamaipata2026Gallery();
     initMaratonTemuco2026Gallery();
     initSollipulli2026Gallery();
+    initPuesco2026Gallery();
+    initKutralkura2026Gallery();
 });
 
 let currentImageIndex = 0;
@@ -255,6 +257,14 @@ function initMaratonTemuco2026Gallery() {
 
 function initSollipulli2026Gallery() {
     initGenericGallery('sollipulli-2026-gallery-container', athleteData.sollipulli2026Gallery, '/Sollipulli Challenge/', 'Sollipulli Challenge 2026');
+}
+
+function initPuesco2026Gallery() {
+    initGenericGallery('puesco-2026-gallery-container', athleteData.puesco2026Gallery, '/Puesco Trail 2026/', 'Puesco Trail 2026');
+}
+
+function initKutralkura2026Gallery() {
+    initGenericGallery('kutralkura-2026-gallery-container', athleteData.kutralkura2026Gallery, '/Kutralkura 2026/', 'Kutralkura Trail 2026');
 }
 
 function addLoadMoreButton(container) {
