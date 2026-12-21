@@ -724,18 +724,22 @@ function initScrollEffects() {
     }
 
     const revealElements = document.querySelectorAll('.section-reveal');
-    const revealOptions = { threshold: 0.1, rootMargin: "0px 0px -50px 0px" };
-    
-    const revealOnScroll = new IntersectionObserver((entries, observer) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('active');
-                observer.unobserve(entry.target);
-            }
-        });
-    }, revealOptions);
-    
-    revealElements.forEach(el => revealOnScroll.observe(el));
+    if ('IntersectionObserver' in window) {
+        const revealOptions = { threshold: 0, rootMargin: "0px 0px 80px 0px" };
+        
+        const revealOnScroll = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, revealOptions);
+        
+        revealElements.forEach(el => revealOnScroll.observe(el));
+    } else {
+        revealElements.forEach(el => el.classList.add('active'));
+    }
 
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener('click', function(e) {
