@@ -79,7 +79,10 @@ export const athleteData = {
         { title: "Realidad Sanmartinense — Gran actuación en el ASICS K42 de Villa La Angostura", link: "https://realidadsm.com/2026/11/08/gran-actuacion-de-los-atletas-locales-en-el-asics-k42-de-villa-la-angostura/" },
         { title: "Diario Andino — Villa La Angostura ya vive el K42", link: "https://www.diarioandino.com.ar/noticias/2026/11/06/239028-villa-la-angostura-ya-vive-el-k42-comenzo-la-fiesta-del-trail-running-con-corredores-de-todo-el-mundo" },
         { title: "Cobertura Runchile — 1ª Fecha Desafío Trail Running Parquemet 2026", link: "https://runchile.cl/cerca-de-1-100-corredores-dieron-vida-a-la-primera-fecha-del-desafio-trail-running-parquemet-2026/" },
-        { title: "Sportlife España — K42 Canarias Anaga Maratón 2026 (4° Luis Valle Barrientos)", link: "https://www.sportlife.es/trailrun/cronicas/roberto-lorenzi-gemma-arenas-se-imponen-en-k42-canarias-anaga-maraton_337423_102.html" }
+        { title: "Sportlife España — K42 Canarias Anaga Maratón 2026 (4° Luis Valle Barrientos)", link: "https://www.sportlife.es/trailrun/cronicas/roberto-lorenzi-gemma-arenas-se-imponen-en-k42-canarias-anaga-maraton_337423_102.html" },
+        { title: "Cobertura Runchile — Maratón de Temuco 2026 (3° General 42K)", link: "https://runchile.cl/mas-de-3-500-corredores-fueron-parte-del-maraton-de-temuco-2026/" },
+        { title: "Cobertura Runchile — Sudamericano de Trail y Montaña Samaipata 2026", link: "https://runchile.cl/dos-campeones-sudamericanos-y-tres-podios-en-el-sudamericano-de-trail-y-montana-2026/" },
+        { title: "Cobertura Runchile — Sollipulli Challenge 2026 (1° General 30K)", link: "https://runchile.cl/sollipulli-challenge-2026-recibio-a-mas-de-130-corredores/" }
     ],
     selections: [
         { year: 2017, event: "Sudamericano de Trail", location: "Argentina", flag: "/banderas/bandera argentina.webp", result: "5° General, 1° por equipos (42K)" },
@@ -89,7 +92,7 @@ export const athleteData = {
         { year: 2019, event: "Mundial de Trail Running", location: "Argentina", flag: "/banderas/bandera argentina.webp", result: "29° del mundo, 3° sudamericano, 1° chileno" },
         { year: 2020, event: "Sudamericano de Trail Running", location: "Chile", flag: "/banderas/bandera chile.webp", result: "Cancelado por pandemia" },
         { year: 2023, event: "Mundial de Trail Running", location: "Austria", flag: "/banderas/bandera austria.svg", result: "Lugar 62 (45K)" },
-        { year: 2026, event: "Sudamericano de Trail Running", location: "Samaipata, Bolivia", flag: "/banderas/bandera bolivia.svg", result: "7° General (43K)" },
+        { year: 2026, event: "Sudamericano de Trail Running", location: "Samaipata, Bolivia", flag: "/banderas/bandera bolivia.svg", result: "7° General (43K • 03:47:17)" },
         { year: 2027, event: "Mundial de Montaña y Trail Running", location: "Sudáfrica", flag: "/banderas/bandera sudafrica.svg", result: "Clasificado (Campeón Nacional Classic 15K)" }
     ],
     utmbCircuit: [
@@ -323,17 +326,19 @@ export const athleteData = {
         { year: 2025, race: "El Cruce Saucony", distance: "100K", position: "6° General", country: "Argentina", highlight: false },
 
         { year: 2026, race: "Kutralkura Trail (Selectiva) <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">17 de enero</span>", distance: "35K", position: "2° General", country: "Chile", highlight: true },
-        { year: 2026, race: "Sollipulli Challenge <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">7 de febrero</span>", distance: "30K", position: "1° General", country: "Chile", highlight: false },
+        { year: 2026, race: "Sollipulli Challenge <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">7 de febrero</span>", distance: "30K", position: "1° General (03:59:18)", country: "Chile", highlight: true },
         { year: 2026, race: "Puesco Trail (Selectiva) <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">28 de febrero</span>", distance: "30K", position: "2° General", country: "Chile", highlight: true },
-        { year: 2026, race: "Maratón de Temuco <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">15 de marzo</span>", distance: "42K", position: "3° General (2:29:30)", country: "Chile", highlight: true },
-        { year: 2026, race: "Sudamericano Samaipata <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">18 de abril</span>", distance: "43K (+1600m)", position: "7° General", country: "Bolivia", highlight: true },
+        { year: 2026, race: "Maratón de Temuco <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">15 de marzo</span>", distance: "42K", position: "3° General (02:29:30)", country: "Chile", highlight: true },
+        { year: 2026, race: "Sudamericano Samaipata <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">18 de abril</span>", distance: "43K (+1600m)", position: "7° General (03:47:17)", country: "Bolivia", highlight: true },
         { year: 2026, race: "Desafío Trail Running ParqueMet <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">17 de mayo</span>", distance: "21K (+1270m)", position: "1° General (02:00:35)", country: "Chile", highlight: true },
         { year: 2026, race: "100K Torrencial Chile by UTMB (PILOLCURA) <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">26 de junio</span>", distance: "106km", position: "1° General (11:35:02)", country: "Chile", highlight: true, utmb: true },
         { year: 2026, race: "Dynafit Transalpine Run (7 Etapas) <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">28 de agosto al 3 de septiembre</span>", distance: "258km", position: "1° General", country: "Suiza", highlight: true },
         { year: 2026, race: "Cascada Trail by Jetour <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">3 de octubre</span>", distance: "30K", position: "1° General", country: "Chile", highlight: true },
         { year: 2026, race: "CMPC Frontera Trail — Campeonato Nacional Classic <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">25 de octubre</span>", distance: "15K", position: "1° General (Campeón Nacional • 01:12:08)", country: "Chile", highlight: true },
         { year: 2026, race: "ASICS K42 Series Villa La Angostura <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">7 de noviembre</span>", distance: "42K", position: "1° General (03:18:47)", country: "Argentina", highlight: true },
-        { year: 2026, race: "K42 Canarias Anaga Marathon <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">6 de diciembre</span>", distance: "44K (+2415m)", position: "4° General (03:54:24)", country: "España", highlight: true }
+        { year: 2026, race: "Piedra del León Trail Running <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">21 de noviembre</span>", distance: "25K", position: "1° General (01:46:12)", country: "Chile", highlight: true },
+        { year: 2026, race: "K42 Canarias Anaga Marathon <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">6 de diciembre</span>", distance: "44K (+2415m)", position: "4° General (03:54:24)", country: "España", highlight: true },
+        { year: 2026, race: "Desafío Trail Running ParqueMet <span style=\"font-size: 0.75em; font-weight: normal; color: var(--color-text-muted); display: block; margin-top: 2px;\">20 de diciembre</span>", distance: "23K", position: "1° General (02:00:42)", country: "Chile", highlight: true }
     ],
     torrencialGallery: [
         "PSX_20260630_185747.jpg", "PSX_20260630_185853.jpg", "PSX_20260630_190041.jpg", "PSX_20260630_190301.jpg",
@@ -473,5 +478,50 @@ export const athleteData = {
         "igexport-DgnYx7hiEWY-20.jpg",
         "1000368589.jpeg",
         "PSX_20261205_205439.jpg"
+    ],
+    parquemetDic2026Gallery: [
+        "PSX_20261221_105634.jpg",
+        "PSX_20261220_215033.jpg"
+    ],
+    piedraDelLeonGallery: [
+        "igexport-DgHAMKqFvNn.jpg",
+        "igexport-DgHAMKqFvNn-2.jpg",
+        "igexport-DgHAMKqFvNn-3.jpg",
+        "igexport-DgHAMKqFvNn-4.jpg"
+    ],
+    samaipata2026Gallery: [
+        "igexport-DXX5SOcEcvF.heic.jpg",
+        "igexport-DXX5SOcEcvF-3.heic.jpg"
+    ],
+    maratonTemuco2026Gallery: [
+        "igexport-DV8bF_SETMQ-2.heic.jpg",
+        "igexport-DV8bF_SETMQ.heic.jpg",
+        "igexport-DV8bF_SETMQ-3.heic.jpg",
+        "igexport-DV8bF_SETMQ-4.heic.jpg",
+        "igexport-DV8bF_SETMQ-5.heic.jpg",
+        "igexport-DV8bF_SETMQ-6.heic.jpg",
+        "igexport-DV8bF_SETMQ-7.heic.jpg",
+        "igexport-DV8bF_SETMQ-8.heic.jpg",
+        "igexport-DV8bF_SETMQ-9.heic.jpg"
+    ],
+    sollipulli2026Gallery: [
+        "_H0A8797.jpg",
+        "DSC_3050.jpg",
+        "Sollipulli_Challenge_2026-003.jpeg",
+        "_H0A8870.jpg",
+        "Sollipulli_Challenge_2026-004.jpeg",
+        "DSC_3053.jpg",
+        "DSC_3063.jpg",
+        "DSC_3496.jpg",
+        "DSC_3514.jpg",
+        "igexport-DUjr4yIkUD7.heic.jpg",
+        "igexport-DUjr4yIkUD7-2.heic.jpg",
+        "igexport-DUjr4yIkUD7-3.heic.jpg",
+        "igexport-DUjr4yIkUD7-4.heic.jpg",
+        "igexport-DUjr4yIkUD7-5.heic.jpg",
+        "igexport-DUwf6W2kciC.heic.jpg",
+        "igexport-DUwf6W2kciC-2.heic.jpg",
+        "igexport-DUwf6W2kciC-3.heic.jpg",
+        "igexport-DUwf6W2kciC-4.heic.jpg"
     ]
 };

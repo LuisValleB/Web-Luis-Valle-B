@@ -74,6 +74,11 @@ document.addEventListener('DOMContentLoaded', () => {
     initK42_2026Gallery();
     initParquemetGallery();
     initK42CanariasGallery();
+    initParquemetDic2026Gallery();
+    initPiedraDelLeonGallery();
+    initSamaipata2026Gallery();
+    initMaratonTemuco2026Gallery();
+    initSollipulli2026Gallery();
 });
 
 let currentImageIndex = 0;
@@ -214,6 +219,42 @@ function initK42CanariasGallery() {
     });
     
     if (athleteData.k42CanariasGallery.length > 6) addLoadMoreButton(container);
+}
+
+function initGenericGallery(containerId, galleryArray, basePath, altPrefix) {
+    const container = document.getElementById(containerId);
+    if (!container || !galleryArray) return;
+
+    galleryArray.forEach((imgSrc, index) => {
+        const wrap = document.createElement('div');
+        wrap.className = 'tar-thumb-wrapper';
+        if (index >= 6) wrap.style.display = 'none';
+        wrap.innerHTML = `<img src="${basePath}${imgSrc}" alt="${altPrefix} Foto ${index + 1}" loading="lazy">`;
+        wrap.addEventListener('click', () => openLightbox(index, galleryArray, basePath));
+        container.appendChild(wrap);
+    });
+
+    if (galleryArray.length > 6) addLoadMoreButton(container);
+}
+
+function initParquemetDic2026Gallery() {
+    initGenericGallery('parquemet-dic-2026-gallery-container', athleteData.parquemetDic2026Gallery, '/Desafio Trail Running ParqueMet Diciembre 2026/', 'Desafío Trail Running ParqueMet Diciembre 2026');
+}
+
+function initPiedraDelLeonGallery() {
+    initGenericGallery('piedra-del-leon-gallery-container', athleteData.piedraDelLeonGallery, '/Piedra del Leon/', 'Piedra del León Trail Running 2026');
+}
+
+function initSamaipata2026Gallery() {
+    initGenericGallery('samaipata-2026-gallery-container', athleteData.samaipata2026Gallery, '/Sudamericano Bolivia 2026/', 'Sudamericano Samaipata Bolivia 2026');
+}
+
+function initMaratonTemuco2026Gallery() {
+    initGenericGallery('maraton-temuco-2026-gallery-container', athleteData.maratonTemuco2026Gallery, '/Maraton Temuco/', 'Maratón de Temuco 2026');
+}
+
+function initSollipulli2026Gallery() {
+    initGenericGallery('sollipulli-2026-gallery-container', athleteData.sollipulli2026Gallery, '/Sollipulli Challenge/', 'Sollipulli Challenge 2026');
 }
 
 function addLoadMoreButton(container) {
