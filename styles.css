@@ -61,16 +61,32 @@ ul { list-style: none; }
 
 /* ================== HERO (KILIAN STYLE) ================== */
 .hero {
-    height: 100vh; min-height: 600px; position: relative;
+    height: 85vh; min-height: 540px; max-height: 820px; position: relative;
     display: flex; align-items: center; justify-content: center;
-    background-image: url("/TAR%2026_S7_Carles%20Iturbe%20-9995.jpg");
-    background-size: cover; background-position: center; background-attachment: fixed;
+    background-color: #242c27;
+    background-image: linear-gradient(160deg, #1f2722 0%, #344038 55%, #242b26 100%);
+    overflow: hidden;
+}
+.hero-bg-picture {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+.hero-bg-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
 }
 .hero-overlay {
     position: absolute; top: 0; left: 0; width: 100%; height: 100%;
-    background: rgba(43, 43, 43, 0.3); /* Un sombreado más cálido/tenue */
+    background: linear-gradient(to bottom, rgba(24, 28, 25, 0.32) 0%, rgba(24, 28, 25, 0.48) 100%);
+    z-index: 1;
 }
-.hero-content { position: relative; z-index: 1; text-align: center; width: 100%; padding: 0 20px; }
+.hero-content { position: relative; z-index: 2; text-align: center; width: 100%; padding: 0 20px; }
 .hero-location { font-family: 'Oswald', sans-serif; font-size: 1.4rem; color: var(--color-gold); text-transform: uppercase; letter-spacing: 6px; margin-bottom: 5px; font-weight: normal; }
 .hero h1 { font-family: 'Oswald', sans-serif; font-size: 9rem; line-height: 0.95; margin: 0; letter-spacing: 2px; color: var(--color-bg-main); text-transform: uppercase; }
 .hero h1 span { color: var(--color-bg-main); }
@@ -1576,7 +1592,8 @@ footer { background: var(--color-accent-green); color: #fff; padding: 30px 20px;
 @media (max-width: 768px) {
     .nav-links { display: none; }
     /* Mobile Hero (Kilian Style) */
-    .hero h1 { font-size: 4.5rem; letter-spacing: 0px; }
+    .hero { height: 70vh; min-height: 440px; }
+    .hero h1 { font-size: clamp(2.8rem, 12.5vw, 4.2rem); letter-spacing: 0px; }
     .hero-location { font-size: 0.9rem; letter-spacing: 2px; }
     .claim { font-size: 1.2rem; }
 
@@ -1953,7 +1970,7 @@ footer { background: var(--color-accent-green); color: #fff; padding: 30px 20px;
 
 @media (max-width: 768px) {
     .hero h1 {
-        font-size: 4.5rem;
+        font-size: clamp(2.8rem, 12.5vw, 4.2rem);
     }
 }
 
