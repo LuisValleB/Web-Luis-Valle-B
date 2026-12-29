@@ -216,8 +216,8 @@ function initK42CanariasGallery() {
         const wrap = document.createElement('div');
         wrap.className = 'tar-thumb-wrapper';
         if (index >= 6) wrap.style.display = 'none';
-        wrap.innerHTML = `<img src="/K42 Canarias 2026/${imgSrc}" alt="K42 Canarias Anaga Marathon 2026 Foto ${index + 1}" loading="lazy">`;
-        wrap.addEventListener('click', () => openLightbox(index, athleteData.k42CanariasGallery, '/K42 Canarias 2026/'));
+        wrap.innerHTML = `<img src="/K42%20Canarias%202026/${imgSrc}" alt="K42 Canarias Anaga Marathon 2026 Foto ${index + 1}" loading="lazy">`;
+        wrap.addEventListener('click', () => openLightbox(index, athleteData.k42CanariasGallery, '/K42%20Canarias%202026/'));
         container.appendChild(wrap);
     });
     

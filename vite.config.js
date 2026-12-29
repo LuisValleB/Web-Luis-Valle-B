@@ -8,6 +8,7 @@ export default defineConfig({
 		rollupOptions: {
 			input: {
 				main: resolve(root, "index.html"),
+				"record-itra-chile-2026": resolve(root, "record-itra-chile-2026/index.html"),
 				"parquemet-diciembre-2026": resolve(root, "parquemet-diciembre-2026/index.html"),
 				"k42-canarias-2026": resolve(root, "k42-canarias-2026/index.html"),
 				"piedra-del-leon-2026": resolve(root, "piedra-del-leon-2026/index.html"),

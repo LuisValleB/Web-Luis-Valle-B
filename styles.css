@@ -680,6 +680,288 @@ ul { list-style: none; }
         gap: 8px;
     }
 }
+/* ================== ITRA RECORD ARTICLE PAGE ================== */
+.itra-record-header .itra-main-h1 {
+    font-size: 3.1rem;
+    line-height: 1.12;
+    margin-bottom: 14px;
+    color: var(--color-text-main);
+    letter-spacing: -0.5px;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.itra-hero-figure {
+    max-width: 900px;
+    margin: 0 auto 32px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+.itra-hero-figure img {
+    width: 100%;
+    height: auto;
+    max-height: 520px;
+    object-fit: cover;
+    object-position: center 25%;
+    display: block;
+}
+.itra-metrics-strip {
+    display: grid;
+    grid-template-columns: 1.45fr 1fr 1.15fr 1fr;
+    gap: 16px;
+    max-width: 900px;
+    margin: 0 auto 44px;
+    align-items: stretch;
+}
+.itra-metric-box {
+    background: #f9f7f1;
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    border-top: 3px solid var(--color-accent-green);
+    border-radius: 10px;
+    padding: 20px 14px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+}
+.itra-metric-primary {
+    border-top: 4px solid var(--color-accent-orange);
+    background: #fdfbf6;
+}
+.itra-metric-value {
+    font-family: var(--font-heading);
+    font-size: 2.15rem;
+    font-weight: 700;
+    color: var(--color-text-main);
+    line-height: 1;
+}
+.itra-metric-hero-num {
+    font-size: 4.2rem;
+    color: var(--color-accent-orange);
+    letter-spacing: -1px;
+}
+.itra-metric-label {
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.7px;
+    color: var(--color-text-muted);
+    font-weight: 500;
+}
+.itra-article-body {
+    max-width: 820px;
+    margin: 0 auto;
+    flex: none;
+    min-width: 0;
+}
+.itra-article-body h3 {
+    font-family: var(--font-heading);
+    font-size: 1.75rem;
+    color: var(--color-accent-green);
+    margin: 38px 0 14px;
+    line-height: 1.25;
+}
+.itra-article-body h3:first-child {
+    margin-top: 0;
+}
+.itra-compare-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin: 26px 0 32px;
+}
+.itra-compare-card {
+    background: #f9f7f1;
+    border-radius: 10px;
+    padding: 22px 22px;
+    border-left: 4px solid var(--color-accent-green);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+}
+.itra-compare-race {
+    border-left-color: var(--color-accent-orange);
+    background: #fdfbf6;
+}
+.itra-compare-header {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+}
+.itra-compare-num {
+    font-family: var(--font-heading);
+    font-size: 2.3rem;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--color-accent-green);
+}
+.itra-compare-race .itra-compare-num {
+    color: var(--color-accent-orange);
+}
+.itra-compare-title {
+    font-family: var(--font-heading);
+    font-size: 1.12rem;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    color: var(--color-text-main);
+    font-weight: 700;
+}
+.itra-compare-card p {
+    margin-bottom: 0;
+    font-size: 1.02rem;
+    line-height: 1.65;
+    color: var(--color-text-main);
+}
+.itra-table-card {
+    margin: 24px 0 28px;
+    padding: 22px 24px;
+}
+.itra-table-scroll {
+    width: 100%;
+    overflow-x: auto;
+}
+.itra-results-table th {
+    text-align: left;
+    font-family: var(--font-heading);
+    font-size: 0.88rem;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: var(--color-accent-green);
+    padding: 8px 6px 10px;
+    border-bottom: 2px solid rgba(107, 132, 116, 0.25);
+}
+.itra-results-table td {
+    padding: 10px 6px;
+}
+.itra-results-table th:last-child,
+.itra-results-table td:last-child {
+    text-align: right;
+    white-space: nowrap;
+}
+.itra-article-quote {
+    background: #f9f7f1;
+    border-left: 4px solid var(--color-accent-orange);
+    border-radius: 0 10px 10px 0;
+    padding: 22px 26px;
+    margin: 28px 0 32px;
+    font-family: var(--font-heading);
+    font-size: 1.4rem;
+    line-height: 1.45;
+    font-style: italic;
+    color: var(--color-text-main);
+}
+.itra-article-signoff {
+    margin-top: 32px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+.itra-signoff-closing {
+    margin-bottom: 4px !important;
+    font-size: 1.25rem;
+}
+.itra-signoff-author {
+    margin-bottom: 0 !important;
+    color: var(--color-text-muted);
+    font-weight: 500;
+}
+.itra-bottom-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+.latest-card-record {
+    border-top: 4px solid var(--color-accent-orange);
+    background: #fdfbf7;
+}
+.latest-card-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+.latest-record-tag {
+    display: inline-block;
+    background: rgba(194, 118, 68, 0.12);
+    color: var(--color-accent-orange);
+    border: 1px solid rgba(194, 118, 68, 0.28);
+    padding: 3px 10px;
+    border-radius: 6px;
+    font-family: var(--font-heading);
+    font-size: 0.74rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+}
+.latest-card-date {
+    font-size: 0.78rem;
+    color: var(--color-text-muted);
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+@media (max-width: 768px) {
+    .itra-record-header .itra-main-h1 {
+        font-size: 1.95rem;
+        line-height: 1.18;
+    }
+    .itra-metrics-strip {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+        margin-bottom: 32px;
+    }
+    .itra-metric-primary {
+        grid-column: 1 / -1;
+        padding: 20px 14px;
+    }
+    .itra-metric-value {
+        font-size: 1.3rem;
+    }
+    .itra-metric-value.itra-metric-hero-num {
+        font-size: 3.6rem;
+    }
+    .itra-metric-box {
+        padding: 12px 6px;
+    }
+    .itra-metric-label {
+        font-size: 0.68rem;
+        letter-spacing: 0.3px;
+    }
+    .itra-article-body h3 {
+        font-size: 1.4rem;
+        margin: 28px 0 12px;
+    }
+    .itra-compare-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    .itra-compare-card {
+        padding: 18px 16px;
+    }
+    .itra-table-card {
+        padding: 14px 12px;
+    }
+    .itra-results-table th,
+    .itra-results-table td {
+        font-size: 0.88rem;
+        padding: 8px 4px;
+    }
+    .itra-article-quote {
+        font-size: 1.15rem;
+        padding: 16px 18px;
+    }
+    .itra-record-epic .tar-actions .btn-primary {
+        width: 100%;
+        text-align: center;
+    }
+}
+
 .ig-video-card-wrapper {
     max-width: 640px;
     margin: 40px auto 0;
