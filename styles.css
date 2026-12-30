@@ -1981,3 +1981,33 @@ footer { background: var(--color-accent-green); color: #fff; padding: 30px 20px;
     justify-content: center;
     margin-top: 20px;
 }
+
+/* ================== PROYECTO DEPORTIVO 2027 ================== */
+.nav-links a, .logo { white-space: nowrap; }
+.project-banner { background: #1d2126; color: #f4efe4; padding: 40px 20px; }
+.project-banner-content { display: flex; justify-content: space-between; align-items: center; gap: 24px 48px; }
+.project-banner h2 { font-size: 2rem; line-height: 1.15; margin-bottom: 8px; }
+.project-banner p { max-width: 60ch; }
+.project-banner .btn { flex: none; background: #9c5426; }
+.project-banner .btn:hover { background: transparent; color: #fff; }
+.project-link { color: #9c5426; border-bottom: 1px solid currentColor; }
+@media (max-width: 1280px) {
+    .nav-links { gap: 14px; }
+    .nav-links a { font-size: 0.78rem; letter-spacing: 0.4px; }
+    .nav-shop { padding: 7px 12px; }
+}
+@media (max-width: 1050px) {
+    .nav-links { gap: 10px; }
+    .nav-links a { font-size: 0.72rem; letter-spacing: 0; }
+    .logo { font-size: 1.15rem; letter-spacing: 0; }
+}
+@media (max-width: 900px) {
+    .nav-links { gap: 8px; flex: none; }
+    .nav-links a { font-size: 0.68rem; }
+    .nav-shop { padding: 6px 9px; }
+    .logo { white-space: normal; font-size: 1.05rem; line-height: 1.15; }
+}
+@media (max-width: 768px) {
+    .project-banner-content { flex-direction: column; align-items: flex-start; }
+    .project-banner h2 { font-size: 1.7rem; }
+}
