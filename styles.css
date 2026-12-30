@@ -1984,13 +1984,13 @@ footer { background: var(--color-accent-green); color: #fff; padding: 30px 20px;
 
 /* ================== PROYECTO DEPORTIVO 2027 ================== */
 .nav-links a, .logo { white-space: nowrap; }
-.project-banner { background: #1d2126; color: #f4efe4; padding: 40px 20px; }
+.project-banner { background: #53685b; color: #fff; padding: 40px 20px; }
 .project-banner-content { display: flex; justify-content: space-between; align-items: center; gap: 24px 48px; }
 .project-banner h2 { font-size: 2rem; line-height: 1.15; margin-bottom: 8px; }
 .project-banner p { max-width: 60ch; }
-.project-banner .btn { flex: none; background: #9c5426; }
-.project-banner .btn:hover { background: transparent; color: #fff; }
-.project-link { color: #9c5426; border-bottom: 1px solid currentColor; }
+.project-banner .btn { flex: none; background: #fff; color: #2b2b2b; }
+.project-banner .btn:hover { background: transparent; border-color: #fff; color: #fff; }
+.project-link { color: #a4562a; border-bottom: 1px solid currentColor; }
 @media (max-width: 1280px) {
     .nav-links { gap: 14px; }
     .nav-links a { font-size: 0.78rem; letter-spacing: 0.4px; }
